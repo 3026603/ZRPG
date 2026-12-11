@@ -2,6 +2,6 @@
   "name": "undead-coop-rpg",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "node server.js" },
+  "scripts": { "start": "node server.js", "postinstall": "node fetch-assets.js" },
   "engines": { "node": ">=18" }
 }
